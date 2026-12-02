@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.Ghouls">
         <defName>FCP_Quest_Followers_Beatrix_Archive</defName>
+        <label>Beatrix's archive</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>150</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

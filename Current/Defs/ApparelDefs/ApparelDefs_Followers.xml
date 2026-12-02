@@ -15,6 +15,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>

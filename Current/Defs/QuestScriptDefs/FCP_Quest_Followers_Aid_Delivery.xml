@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Followers_Aid_Delivery</defName>
+        <label>aid delivery</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>15</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

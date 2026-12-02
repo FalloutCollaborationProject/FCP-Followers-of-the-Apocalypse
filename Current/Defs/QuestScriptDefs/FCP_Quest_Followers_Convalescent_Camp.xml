@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Followers_Convalescent_Camp</defName>
+        <label>convalescent camp</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>15</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>
