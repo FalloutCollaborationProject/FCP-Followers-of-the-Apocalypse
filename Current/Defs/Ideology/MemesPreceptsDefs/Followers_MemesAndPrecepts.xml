@@ -155,6 +155,7 @@
         <defName>FCP_IdeoRole_Followers_Physician</defName>
         <label>Physician</label>
         <description>Physicians are trusted with the chapter's hardest medical cases, treating anyone who comes through the door regardless of who they used to answer to.</description>
+        <nameMaker>FCP_RoleNameMaker_FollowersPhysician</nameMaker>
         <iconPath>UI/Memes/Loyalist</iconPath>
         <roleRequirements>
             <li Class="RoleRequirement_MinSkillAny">
@@ -181,5 +182,14 @@
         </roleEffects>
         <displayOrderInImpact>2</displayOrderInImpact>
     </PreceptDef>
+
+    <RulePackDef>
+        <defName>FCP_RoleNameMaker_FollowersPhysician</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_roleName->Physician</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
 
 </Defs>
