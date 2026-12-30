@@ -14,8 +14,7 @@
         <stockGenerators>
 
             <!-- Currency -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>700~1600</countRange>
             </li>
 
@@ -87,8 +86,7 @@
         <stockGenerators>
 
             <!-- Currency -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>400~1000</countRange>
             </li>
 
@@ -150,8 +148,7 @@
         <stockGenerators>
 
             <!-- Currency -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>600~1400</countRange>
             </li>
 
@@ -216,8 +213,7 @@
         <stockGenerators>
 
             <!-- Currency -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>500~1200</countRange>
             </li>
 
@@ -273,8 +269,7 @@
         <stockGenerators>
 
             <!-- Currency -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>500~1200</countRange>
             </li>
 

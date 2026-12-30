@@ -12,8 +12,7 @@
         <stockGenerators>
 
             <!-- Resources -->
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>200~500</countRange>
             </li>
             <li Class="StockGenerator_SingleDef">
